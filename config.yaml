@@ -4,43 +4,45 @@
 # Fuel values are static until the pricing committee changes them (expected Dec 2026).
 
 blog:
-  blog_id:"1302262100063666035"
+
+  blog_id: "1302262100063666035"
   # page_id: Blogger page id of «أسعار اليوم في مصر» — verified 2026-11-12 18:30.
-  page_id:"356166536423189256"
+  page_id: "356166536423189256"
 
 guide:
   # INERT record (documentation only — the script never reads this block,
   # same as `blog:` above; the live IDs come from the GUIDE_BLOG_ID /
   # GUIDE_PAGE_ID secrets). Guide blog «دليل كل حاجة».
-  blog_id:"3576572750368597138"
+  blog_id: "3576572750368597138"
   # page_id: Blogger page id of «أسعار اليوم في القاهرة» — filled in once
   # the page is created on the Guide blog (PLACEHOLDER until then).
-  page_id:"6714317575238257796"
+  page_id: "6714317575238257796"
+
 
 manual:
   # CBE official USD buy/sell — copy from cbe.org.eg each morning (site blocks bots).
   # Dated: 2026-11-29 (Sunday close — Youm7 evening report 22:00 + albawabhnews evening + Banky precise 54.5614/54.6994 agree; morning reports showing 54.77/54.91 are Thursday's carryover).
-  usd_cbe_buy:54.56
-  usd_cbe_sell:54.69
+  usd_cbe_buy: 54.56
+  usd_cbe_sell: 54.69
   # Bank rates (NBE / Banque Misr) — dated 2026-11-29 (Sunday close — Youm7 evening: NBE + Banque Misr + CIB + Cairo + United all agree 54.57/54.67).
-  usd_bank_buy:54.57
-  usd_bank_sell:54.67
+  usd_bank_buy: 54.57
+  usd_bank_sell: 54.67
   # EGX close — dated 2026-11-29 (Sunday close — Amwal Alghad / Fana / Akhbar Elyoum / Masrawy / egy24 agree: +0.87% / +2.83% / +2.24%).
   # egx_date MUST be updated together with these three values — the page header
   # («إغلاق …») and the change column show this date, and the script never
   # advances it on its own. Format: YYYY-MM-DD.
-  egx_date:"2026-11-29"
-  egx30:50747
-  egx70:17364.36
-  egx100:23188.48
+  egx_date: "2026-11-29"
+  egx30: 50747
+  egx70: 17364.36
+  egx100: 23188.48
   # Food commodities (Cabinet portal via Masrawy) — dated 2026-11-29 (Sunday — Masrawy daytime + ElBashayer agree).
   # NOTE: Sunday's sources: Masrawy + ElBashayer.
-  food_rice:34.89
-  food_sugar:34.16
-  food_sunflower:94.56
-  food_corn:109.82
-  food_flour:28.52
-  food_beans:56.94
+  food_rice: 34.89
+  food_sugar: 34.16
+  food_sunflower: 94.56
+  food_corn: 109.82
+  food_flour: 28.52
+  food_beans: 56.94
   # Obour wholesale prices (EGP/kg) — dated 2026-11-29 (Sunday — Masrawy + ElWatan via the official Obour site agree; tomato lo 12.5 per ElWatan / Shorouk / albawabh).
   # Source: the market's official site, as carried daily by Masrawy
   # (the official site URL itself is still unconfirmed — no auto-scraper
@@ -48,9 +50,9 @@ manual:
   # obour_date MUST be updated together with these values — the Obour
   # section header shows this date, and the script never advances it.
   # Format: YYYY-MM-DD. Ranges are wholesale; retail runs ~5–10 EGP/kg higher.
-  # NOTE: Masrawy 11:34 + MENAFN agreed on the Sunday snapshot (deltas vs Saturday stated); Cairo24 05:10 + Youm7 08:19 agree on the Saturday snapshot (tomato 10-15, potato 16-20, onions 17-20, zucchini 7-15, cucumber 7-15, pepper 6-12, orange 11-15, lemon 16-20).
-  # Dated 2026-11-23 (Monday — official site via Masrawy + ElWatan + Cairo24 majority: potato 20–27, onions 18–22, zucchini 8–16, cucumber 9–15, pepper 10–15, orange 11–17, lemon 12–20, tilapia 71–75) — NOTE: the "official" site page seems to be the same URL that on Monday published Monday's snapshot, so its values were NOT advanced past Thursday.
-  # Tilapia kept 71–75: Akhbar Elyoum alone says 73–77 but its vegetable block is Sunday's stale values (potato 20–27, onions 18–22, zucchini 8–16, cucumber 9–15, pepper 10–15, orange 11–17, lemon 12–20), so the fish claim is unconfirmed — keep last good value.
+  # NOTE: Masrawy 11:34 + MENAFN agreed on the Sunday snapshot (deltas vs Saturday stated); Cairo24 05:06/banker.news/agrinewz/akhbarelyom republished Thursday's values (stale early reports). Tilapia kept 71–75: بلطي 1 unchanged per agrinewz/banker.news/vet-pen/akhbarelyom; Masrawy 69–77 is a blended range, not بلطي 1.
+  # Dated 2026-11-23 (Monday — official site via Masrawy + ElWatan + Cairo24 majority: potato 20–27, onions 15–20, pepper 8–12, orange 10–15, lemon 13–20; tomato 10–15 and zucchini 6–15 and cucumber 7–11 per ElWatan/Cairo24 vs Masrawy 11–15/6–13/7–12; Shorouk/Akhbar Elyoum/sahafa24/egy24 republish Sunday's values — stale).
+  # Tilapia kept 71–75: Akhbar Elyoum alone says 73–77 but its vegetable block is Sunday's stale values — unverified, last good value kept.
   obour_date: "2026-11-29"
   obour_tomato_lo: 12.5
   obour_tomato_hi: 17.5
@@ -73,11 +75,16 @@ manual:
   obour_tilapia_lo: 71
   obour_tilapia_hi: 75
 
+  # Static fuel table (committee decision 15 Oct 2026, valid to 31 Dec 2026).
 fuel:
-  # Retail fuel prices (EGP/litre) — committee rates from 2025-10-17
-  # (updated once when the committee meets; no daily tracking needed).
-  fuel_92: 19.00
-  fuel_95: 21.00
-  fuel_80: 17.75
-  fuel_diesel: 17.50
-  fuel_lpg: 225.00
+  f80: 20.75
+  f92: 22.25
+  f95: 24.00
+  diesel: 20.50
+  butane: 275
+  cng: 13
+
+validation:
+  max_gold_move_pct: 5.0
+  max_usd_move_pct: 2.0
+  max_theory_deviation_pct: 3.0
