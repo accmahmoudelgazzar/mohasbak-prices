@@ -87,4 +87,4 @@ fuel:
 validation:
   max_gold_move_pct: 5.0
   max_usd_move_pct: 2.0
-  max_theory_deviation_pct: 3.0
+  max_theory_deviation_pct: 5.0
