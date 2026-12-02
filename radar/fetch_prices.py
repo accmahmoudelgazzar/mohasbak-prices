@@ -516,7 +516,7 @@ def blogger_access_token(client_id, client_secret, refresh_token):
 def blogger_update_page(blog_id, page_id, html, token):
     url = f"https://www.googleapis.com/blogger/v3/blogs/{blog_id}/pages/{page_id}"
     body = json.dumps({"content": html}).encode("utf-8")
-    req = urllib.request.Request(url, data=body, method="PUT", headers={
+    req = urllib.request.Request(url, data=body, method="PATCH", headers={
         **UA, "Authorization": f"Bearer {token}",
         "Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=40) as resp:
