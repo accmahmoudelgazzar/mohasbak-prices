@@ -21,29 +21,29 @@ guide:
 
 manual:
   # CBE official USD buy/sell — copy from cbe.org.eg each morning (site blocks bots).
-  # Dated: 2026-12-01 (Tuesday close — Youm7 evening + BankersToday precise 53.9434/54.0834 + banker.news + Aleqaria agree: 53.94/54.08; morning reports 54.36/54.50 are the morning snapshot, not the close).
-  usd_cbe_buy: 53.94
-  usd_cbe_sell: 54.08
-  # Bank rates (NBE / Banque Misr) — dated 2026-12-01 (Tuesday close — Youm7 evening + BankersToday: 53.97/54.07).
-  usd_bank_buy: 53.97
-  usd_bank_sell: 54.07
-  # EGX close — dated 2026-12-01 (Tuesday close — Youm7 / Amwal Alghad / Shorouk / Fintechgate agree: +0.56% / +0.27% / +0.31%).
+  # Dated: 2026-12-02 (Wednesday close — Youm7 14:54 + ElBalad 17:00 + AlArabiya + Cairo24 + AlBorsa + Bloom-Gate agree: 53.85/53.99, down 9p from Tuesday 53.94/54.08; Finnhub USD/EGP 53.85 at 21:46 UTC confirms; AlMasryAlYoum/ElWatan 53.94/54.08 are the 08:02 morning snapshot per Al3hdnews timeline — not adopted).
+  usd_cbe_buy: 53.85
+  usd_cbe_sell: 53.99
+  # Bank rates (NBE / Banque Misr) — dated 2026-12-02 (Wednesday close — ElBalad + AlBorsa + Bloom-Gate + Al3hdnews: 53.88/53.98; Masr24 53.97/54.07 is Tuesday's close republished — not adopted).
+  usd_bank_buy: 53.88
+  usd_bank_sell: 53.98
+  # EGX close — dated 2026-12-02 (Wednesday close — ElWatan / AlYaum / Estsmararabe / Albosla / CNewsArab agree: −0.64% / −1.01% / −0.85%).
   # egx_date MUST be updated together with these three values — the page header
   # («إغلاق …») and the change column show this date, and the script never
   # advances it on its own. Format: YYYY-MM-DD.
-  egx_date: "2026-12-01"
-  egx30: 51439.54
-  egx70: 17767.14
-  egx100: 23666.40
-  # Food commodities (Cabinet portal via Masrawy) — dated 2026-12-01 (Tuesday — Masrawy daytime: «استقرت ... مقارنة بمستوياتها المسجلة أمس» — values identical to Monday's config verbatim; watan.khabars7/eldyar show a different portal snapshot — not adopted; ElBalad a third — not adopted).
+  egx_date: "2026-12-02"
+  egx30: 51108.51
+  egx70: 17587.43
+  egx100: 23464.47
+  # Food commodities (Cabinet portal via Masrawy) — dated 2026-12-02 (Wednesday — ElBalad + AlMasryAlYoum + theeditor.news agree verbatim on the portal snapshot: rice 34.89, sugar 35.31, sunflower 111.22, corn 132.28, flour 27.88, beans 63.28 unchanged).
   # NOTE: Monday's portal reading moved vs Sunday's config on several items (beans +11%, sunflower +10.6%, corn +15.3%) — portal's own deltas vs its yesterday reading are small; two sources agree verbatim.
-  food_rice: 34.95
-  food_sugar: 36.77
-  food_sunflower: 104.58
-  food_corn: 126.64
-  food_flour: 29.86
+  food_rice: 34.89
+  food_sugar: 35.31
+  food_sunflower: 111.22
+  food_corn: 132.28
+  food_flour: 27.88
   food_beans: 63.28
-  # Obour wholesale prices (EGP/kg) — dated 2026-12-01 (Tuesday — Masrawy + ElWatan + AlMasryAlYoum via the official Obour site agree: tomato 7–15 down 5, potato 20–27 up 3, onion 17–20 up 1, zucchini 7–13 down 1, romi pepper 7–11 down 1; cucumber/orange/lemon unchanged. Shorouk/Gomhuria/ElBalad republish Monday's ranges — stale morning snapshot, not adopted).
+  # Obour wholesale prices (EGP/kg) — dated 2026-12-02 (Wednesday — ElWatan 10:01 + Cairo24 06:28 + egy2day via the official Obour site / morning auction agree: all nine ranges UNCHANGED from Tuesday; only the date advances. Shorouk republishes Monday's ranges — stale, not adopted; nabd/business24 shows a different set — not adopted).
   # Source: the market's official site, as carried daily by Masrawy
   # (the official site URL itself is still unconfirmed — no auto-scraper
   # until it is resolved; until then these fields are manual like food/CBE).
@@ -53,7 +53,7 @@ manual:
   # NOTE: Masrawy 11:34 + MENAFN agreed on the Sunday snapshot (deltas vs Saturday stated); Cairo24 05:06/banker.news/agrinewz/akhbarelyom republished Thursday's values (stale early reports). Tilapia kept 71–75: بلطي 1 unchanged per agrinewz/banker.news/vet-pen/akhbarelyom; Masrawy 69–77 is a blended range, not بلطي 1.
   # Dated 2026-11-23 (Monday — official site via Masrawy + ElWatan + Cairo24 majority: potato 20–27, onions 15–20, pepper 8–12, orange 10–15, lemon 13–20; tomato 10–15 and zucchini 6–15 and cucumber 7–11 per ElWatan/Cairo24 vs Masrawy 11–15/6–13/7–12; Shorouk/Akhbar Elyoum/sahafa24/egy24 republish Sunday's values — stale).
   # Tilapia kept 71–75: Akhbar Elyoum alone says 73–77 but its vegetable block is Sunday's stale values — unverified, last good value kept.
-  obour_date: "2026-12-01"
+  obour_date: "2026-12-02"
   obour_tomato_lo: 7
   obour_tomato_hi: 15
   obour_potato_lo: 20
