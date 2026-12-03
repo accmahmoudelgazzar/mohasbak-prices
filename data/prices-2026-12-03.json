@@ -1,13 +1,13 @@
 {
   "date": "2026-12-03",
-  "stamp_cairo": "الخميس 3 ديسمبر 2026 — 09:00 ص",
+  "stamp_cairo": "الخميس 3 ديسمبر 2026 — 10:43 ص",
   "run_slot": "morning",
   "next_update": "16:00",
   "values": {
-    "gold_usd_oz": 3681.18,
-    "gold_egp_gram_24k": 6391.36,
-    "silver_usd_oz": 46.08,
-    "btc_usd_xaus": 56923,
+    "gold_usd_oz": 3650.82,
+    "gold_egp_gram_24k": 6338.65,
+    "silver_usd_oz": 45.43,
+    "btc_usd_xaus": 55941,
     "usd_egp_mid": 54.002676,
     "eur_mid": 58.58,
     "gbp_mid": 70.28,
@@ -28,10 +28,10 @@
     "s925_sell": 74.0,
     "s800_buy": 61.75,
     "s800_sell": 64.0,
-    "btc_usd": 56940,
-    "btc_egp": 3071697,
-    "eth_usd": 1594.62,
-    "eth_egp": 86024,
+    "btc_usd": 55925,
+    "btc_egp": 3014146,
+    "eth_usd": 1568.87,
+    "eth_egp": 84556,
     "usd_cbe_buy": 53.85,
     "usd_cbe_sell": 53.99,
     "usd_bank_buy": 53.88,
@@ -79,7 +79,7 @@
     "egx70": -1.0114739907492096,
     "egx100": -0.8532349660277874
   },
-  "run_hhmm": "09:00 ص",
+  "run_hhmm": "10:43 ص",
   "egx_date": "2026-12-02",
   "obour_date": "2026-12-02"
 }
