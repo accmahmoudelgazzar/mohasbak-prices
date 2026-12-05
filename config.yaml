@@ -35,7 +35,7 @@ manual:
   egx30: 50909.88
   egx70: 17492
   egx100: 23303
-  # Food commodities (Cabinet portal via Masrawy) — dated 2026-12-04 (Friday — AlMasryAlYoum portal table Friday = Thursday values verbatim: rice 35.01, sugar 35.60, sunflower 109.41, corn 130.52, flour 27.69, beans 62.73; christian-dogma confirms same values; sunflower 109.41 noted as Dec 3 reading carried over).
+  # Food commodities (Cabinet portal via Masrawy) — dated 2026-12-05 (Saturday — AlMasryAlYoum portal table Saturday = Thursday values verbatim: rice 35.01, sugar 35.60, sunflower 109.41, corn 130.52, flour 27.69, beans 62.73; christian-dogma confirms same values; sunflower 109.41 noted as Dec 3 reading carried over).
   # NOTE: Monday's portal reading moved vs Sunday's config on several items (beans +11%, sunflower +10.6%, corn +15.3%) — portal's own deltas vs its yesterday reading are small; two sources agree verbatim.
   food_rice: 35.01
   food_sugar: 35.60
@@ -43,7 +43,7 @@ manual:
   food_corn: 130.52
   food_flour: 27.69
   food_beans: 62.73
-  # Obour wholesale prices (EGP/kg) — dated 2026-12-04 (Friday — Masrawy 11:39 + Shorouk 10:34 + AgriNews via the official Obour site agree: all nine ranges UNCHANGED from Thursday; only the date advances. ElWatan 01:22 شعبة ranges differ — not adopted; tilapia kept 71-75, no new wholesale report).
+  # Obour wholesale prices (EGP/kg) — dated 2026-12-05 (Saturday — Masrawy 11:27 + AlMasryAlYoum + ElWatan + ElBalad via the official Obour site agree: all nine ranges UNCHANGED from Friday; only the date advances. Tilapia kept 71-75, no new wholesale report).
   # Source: the market's official site, as carried daily by Masrawy
   # (the official site URL itself is still unconfirmed — no auto-scraper
   # until it is resolved; until then these fields are manual like food/CBE).
@@ -53,7 +53,7 @@ manual:
   # NOTE: Masrawy 11:34 + MENAFN agreed on the Sunday snapshot (deltas vs Saturday stated); Cairo24 05:06/banker.news/agrinewz/akhbarelyom republished Thursday's values (stale early reports). Tilapia kept 71–75: بلطي 1 unchanged per agrinewz/banker.news/vet-pen/akhbarelyom; Masrawy 69–77 is a blended range, not بلطي 1.
   # Dated 2026-11-23 (Monday — official site via Masrawy + ElWatan + Cairo24 majority: potato 20–27, onions 15–20, pepper 8–12, orange 10–15, lemon 13–20; tomato 10–15 and zucchini 6–15 and cucumber 7–11 per ElWatan/Cairo24 vs Masrawy 11–15/6–13/7–12; Shorouk/Akhbar Elyoum/sahafa24/egy24 republish Sunday's values — stale).
   # Tilapia kept 71–75: Akhbar Elyoum alone says 73–77 but its vegetable block is Sunday's stale values — unverified, last good value kept.
-  obour_date: "2026-12-04"
+  obour_date: "2026-12-05"
   obour_tomato_lo: 7
   obour_tomato_hi: 15
   obour_potato_lo: 20
