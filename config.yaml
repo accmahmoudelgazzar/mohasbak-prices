@@ -21,29 +21,29 @@ guide:
 
 manual:
   # CBE official USD buy/sell — copy from cbe.org.eg each morning (site blocks bots).
-  # Dated: 2026-12-08 (Tuesday close — AlMasryAlYoum close report + Youm7 agree 53.94/54.08).
-  usd_cbe_buy: 53.94
-  usd_cbe_sell: 54.08
-  # Bank rates (NBE / Banque Misr) — dated 2026-12-08 (Tuesday close — close reports unanimous 53.95/54.05).
-  usd_bank_buy: 53.95
-  usd_bank_sell: 54.05
-  # EGX close — dated 2026-12-08 (Tuesday close — Youm7 + Masrawy + Mubasher + Amwal Alghad + banker.news agree 51230.14/17211.52/23017.83, market cap 4.129tn).
+  # Dated: 2026-12-09 (Wednesday close — AlMasryAlYoum + ElWatan + Youm7 close reports agree 54.05/54.19; morning reports 53.94/54.08 superseded).
+  usd_cbe_buy: 54.05
+  usd_cbe_sell: 54.19
+  # Bank rates (NBE / Banque Misr) — dated 2026-12-09 (Wednesday close — close reports unanimous 54.06/54.16).
+  usd_bank_buy: 54.06
+  usd_bank_sell: 54.16
+  # EGX close — dated 2026-12-09 (Wednesday close — Youm7 + Mubasher + ElBalad + Aleqaria + OpenStock agree 50947.51/17017.57/22770.63, -0.55%/-1.13%/-1.07%, market cap -33bn to 4.096tn).
   # egx_date MUST be updated together with these three values — the page header
   # («إغلاق …») and the change column show this date, and the script never
   # advances it on its own. Format: YYYY-MM-DD.
-  egx_date: "2026-12-08"
-  egx30: 51230.14
-  egx70: 17211.52
-  egx100: 23017.83
-  # Food commodities (Cabinet portal via Masrawy) — dated 2026-12-08 (Tuesday close — AlMasryAlYoum + 3 sources agree, unchanged from Monday).
+  egx_date: "2026-12-09"
+  egx30: 50947.51
+  egx70: 17017.57
+  egx100: 22770.63
+  # Food commodities (Cabinet portal via Masrawy) — dated 2026-12-09 (Wednesday close — Masrawy daytime report, the standard source; AlMasryAlYoum shows stale Dec 7 values, Mubasher/egy2day show the Dec 8 reading).
   # NOTE: Monday's portal reading moved vs Sunday's config on several items (beans +11%, sunflower +10.6%, corn +15.3%) — portal's own deltas vs its yesterday reading are small; two sources agree verbatim.
-  food_rice: 34.42
-  food_sugar: 33.74
-  food_sunflower: 83.00
-  food_corn: 112.45
-  food_flour: 27.81
-  food_beans: 53.82
-  # Obour wholesale prices (EGP/kg) — dated 2026-12-08 (Tuesday close — official site via Masrawy + ElWatan, Cairo24/alsabahalyoum repeat Monday values — stale, not adopted).
+  food_rice: 34.95
+  food_sugar: 36.77
+  food_sunflower: 104.58
+  food_corn: 126.64
+  food_flour: 29.86
+  food_beans: 63.28
+  # Obour wholesale prices (EGP/kg) — dated 2026-12-09 (Wednesday close — official site via Masrawy + ElWatan + Cairo24 agreeing on most items; AlHassad/Shorouk/ElBashayer show Tuesday values — stale, not adopted; lemon 13-23 per Masrawy vs 15-20 ElWatan/Cairo24 — Masrawy standard adopted; cucumber 10-14 per Masrawy vs 10-15 ElWatan — Masrawy adopted).
   # Source: the market's official site, as carried daily by Masrawy
   # (the official site URL itself is still unconfirmed — no auto-scraper
   # until it is resolved; until then these fields are manual like food/CBE).
@@ -53,22 +53,22 @@ manual:
   # NOTE: Masrawy 11:34 + MENAFN agreed on the Sunday snapshot (deltas vs Saturday stated); Cairo24 05:06/banker.news/agrinewz/akhbarelyoum republished Thursday's values (stale early reports). Tilapia kept 71–75: بلطي 1 unchanged per agrinewz/banker.news/vet-pen/akhbarelyoum; Masrawy 69–77 is a blended range, not بلطي 1.
   # Dated 2026-11-23 (Monday — official site via Masrawy + ElWatan + Cairo24 majority: potato 20–27, onions 15–20, pepper 8–12, orange 10–15, lemon 13–20; tomato 10–15 and zucchini 6–15 and cucumber 7–11 per ElWatan/Cairo24 vs Masrawy 11–15/6–13/7–12; Shorouk/Akhbar Elyoum/sahafa24/egy24 republish Sunday's values — stale).
   # Tilapia kept 71–75: Akhbar Elyoum alone says 73–77 but its vegetable block is Sunday's stale values — unverified, last good value kept.
-  obour_date: "2026-12-08"
-  obour_tomato_lo: 6
+  obour_date: "2026-12-09"
+  obour_tomato_lo: 7
   obour_tomato_hi: 11
-  obour_potato_lo: 21
-  obour_potato_hi: 29
-  obour_white_onion_lo: 17
-  obour_white_onion_hi: 23
-  obour_red_onion_lo: 17
-  obour_red_onion_hi: 20
-  obour_zucchini_lo: 12
-  obour_zucchini_hi: 18
-  obour_baladi_cucumber_lo: 12
+  obour_potato_lo: 15
+  obour_potato_hi: 25
+  obour_white_onion_lo: 18
+  obour_white_onion_hi: 22
+  obour_red_onion_lo: 16
+  obour_red_onion_hi: 19
+  obour_zucchini_lo: 8
+  obour_zucchini_hi: 16
+  obour_baladi_cucumber_lo: 10
   obour_baladi_cucumber_hi: 14
-  obour_romaine_pepper_lo: 12
-  obour_romaine_pepper_hi: 18
-  obour_baladi_orange_lo: 10
+  obour_romaine_pepper_lo: 9
+  obour_romaine_pepper_hi: 13
+  obour_baladi_orange_lo: 11
   obour_baladi_orange_hi: 15
   obour_baladi_lemon_lo: 13
   obour_baladi_lemon_hi: 23
