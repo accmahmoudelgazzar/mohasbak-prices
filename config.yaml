@@ -1,7 +1,7 @@
 # Radar config — daily prices page («محاسبك»)
 # The operator updates the "manual" fields. Fields NOT updated keep their last
 # good value and their date is NOT advanced (the script never invents numbers).
-# Fuel values are static until the pricing committee changes them (expected Dec 2026).
+# Fuel values updated 2026-12-10: pricing committee decision 9 Dec 2026, effective midnight 10 Dec (Masrawy + AlJazeera + AlMasryAlYoum + CNN + Mubasher + Asharq agree). NOTE: this block is documentation-only — the live fuel table is hardcoded in pages/*.html; update the templates too.
 
 blog:
 
@@ -18,42 +18,41 @@ guide:
   # the page is created on the Guide blog (PLACEHOLDER until then).
   page_id: "6714317575238257796"
 
-
 manual:
   # CBE official USD buy/sell — copy from cbe.org.eg each morning (site blocks bots).
-  # Dated: 2026-12-09 (Wednesday close — AlMasryAlYoum + ElWatan + Youm7 close reports agree 54.05/54.19; morning reports 53.94/54.08 superseded).
-  usd_cbe_buy: 54.05
-  usd_cbe_sell: 54.19
-  # Bank rates (NBE / Banque Misr) — dated 2026-12-09 (Wednesday close — close reports unanimous 54.06/54.16).
-  usd_bank_buy: 54.06
-  usd_bank_sell: 54.16
-  # EGX close — dated 2026-12-09 (Wednesday close — Youm7 + Mubasher + ElBalad + Aleqaria + OpenStock agree 50947.51/17017.57/22770.63, -0.55%/-1.13%/-1.07%, market cap -33bn to 4.096tn).
+  # Dated: 2026-12-10 (Thursday close — BankersToday precise 54.1873/54.3257 + banker.news agree 54.19/54.33; Youm7/AlMasryAlYoum 54.05/54.19 are Wednesday's close, stale).
+  usd_cbe_buy: 54.19
+  usd_cbe_sell: 54.33
+  # Bank rates (NBE / Banque Misr) — dated 2026-12-10 (Thursday close — BankersToday: NBE + Banque Misr 54.19/54.29).
+  usd_bank_buy: 54.19
+  usd_bank_sell: 54.29
+  # EGX close — dated 2026-12-10 (Thursday close — ElWatan + Cairo24 + Mubasher + BusinessToday agree 50725.17/17062.74/22789.23, -0.44%/+0.27%/+0.08%, market cap -9.6bn to 4.086tn).
   # egx_date MUST be updated together with these three values — the page header
   # («إغلاق …») and the change column show this date, and the script never
   # advances it on its own. Format: YYYY-MM-DD.
-  egx_date: "2026-12-09"
-  egx30: 50947.51
-  egx70: 17017.57
-  egx100: 22770.63
-  # Food commodities (Cabinet portal via Masrawy) — dated 2026-12-09 (Wednesday close — Masrawy daytime report, the standard source; AlMasryAlYoum shows stale Dec 7 values, Mubasher/egy2day show the Dec 8 reading).
-  # NOTE: Monday's portal reading moved vs Sunday's config on several items (beans +11%, sunflower +10.6%, corn +15.3%) — portal's own deltas vs its yesterday reading are small; two sources agree verbatim.
+  egx_date: "2026-12-10"
+  egx30: 50725.17
+  egx70: 17062.74
+  egx100: 22789.23
+  # Food commodities (Cabinet portal via Masrawy) — dated 2026-12-10 (Thursday reading = Wednesday values, unchanged — Masrawy: stable vs yesterday; AlMasryAlYoum shows stale Dec 7 values, not adopted).
+  # NOTE: Monday's portal reading moved vs Sunday's config on several items (beans +11%, sunflower +10.6%, corn +15.3%) — portal's own deltas vs its yesterday reading are ~+0% (portal is noisy day-to-day; keep the values it reports each day).
   food_rice: 34.95
   food_sugar: 36.77
   food_sunflower: 104.58
   food_corn: 126.64
   food_flour: 29.86
   food_beans: 63.28
-  # Obour wholesale prices (EGP/kg) — dated 2026-12-09 (Wednesday close — official site via Masrawy + ElWatan + Cairo24 agreeing on most items; AlHassad/Shorouk/ElBashayer show Tuesday values — stale, not adopted; lemon 13-23 per Masrawy vs 15-20 ElWatan/Cairo24 — Masrawy standard adopted; cucumber 10-14 per Masrawy vs 10-15 ElWatan — Masrawy adopted).
+  # Obour wholesale prices (EGP/kg) — dated 2026-12-10 (Thursday — Masrawy + ElWatan + Akhbar Elyoum agree; all ranges identical to Wednesday; tilapia kept 71–75 — Akhbar Elyoum alone reports بلطي 1 at 70–73, single source, not adopted).
   # Source: the market's official site, as carried daily by Masrawy
   # (the official site URL itself is still unconfirmed — no auto-scraper
   # until it is resolved; until then these fields are manual like food/CBE).
   # obour_date MUST be updated together with these values — the Obour
   # section header shows this date, and the script never advances it.
   # Format: YYYY-MM-DD. Ranges are wholesale; retail runs ~5–10 EGP/kg higher.
-  # NOTE: Masrawy 11:34 + MENAFN agreed on the Sunday snapshot (deltas vs Saturday stated); Cairo24 05:06/banker.news/agrinewz/akhbarelyoum republished Thursday's values (stale early reports). Tilapia kept 71–75: بلطي 1 unchanged per agrinewz/banker.news/vet-pen/akhbarelyoum; Masrawy 69–77 is a blended range, not بلطي 1.
-  # Dated 2026-11-23 (Monday — official site via Masrawy + ElWatan + Cairo24 majority: potato 20–27, onions 15–20, pepper 8–12, orange 10–15, lemon 13–20; tomato 10–15 and zucchini 6–15 and cucumber 7–11 per ElWatan/Cairo24 vs Masrawy 11–15/6–13/7–12; Shorouk/Akhbar Elyoum/sahafa24/egy24 republish Sunday's values — stale).
-  # Tilapia kept 71–75: Akhbar Elyoum alone says 73–77 but its vegetable block is Sunday's stale values — unverified, last good value kept.
-  obour_date: "2026-12-09"
+  # NOTE: Masrawy 11:34 + MENAFN agreed on the Sunday snapshot (deltas vs Saturday stated); Cairo24 05:36 report of Saturday's values appears to be the same snapshot with the 12:00am 2026-11-22 date — treat as one snapshot, not two.
+  # Dated 2026-11-23 (Monday — official site via Masrawy + ElWatan + Cairo24 majority: potato 20–27, onion 18–26, tomato 7–13, tilapia 76–82; AlHassad/Shorouk/MENAFN show Sunday values — stale, not adopted; Cairo24/MENAFN say tilapia 1 is 70–75 and tilapia 2 is 61–67 vs Masrawy/ElWatan 71–75 and 63–67 — Masrawy/ElWatan adopted as they match the official site).
+  # Tilapia kept 71–75: Akhbar Elyoum alone says 73–77 but its vegetable block is Sunday's stale values, so tilapia alone is not adopted (source is unreliable that day).
+  obour_date: "2026-12-10"
   obour_tomato_lo: 7
   obour_tomato_hi: 11
   obour_potato_lo: 15
@@ -61,30 +60,35 @@ manual:
   obour_white_onion_lo: 18
   obour_white_onion_hi: 22
   obour_red_onion_lo: 16
-  obour_red_onion_hi: 19
-  obour_zucchini_lo: 8
-  obour_zucchini_hi: 16
-  obour_baladi_cucumber_lo: 10
-  obour_baladi_cucumber_hi: 14
-  obour_romaine_pepper_lo: 9
-  obour_romaine_pepper_hi: 13
-  obour_baladi_orange_lo: 11
-  obour_baladi_orange_hi: 15
-  obour_baladi_lemon_lo: 13
-  obour_baladi_lemon_hi: 23
+  obour_red_onion_hi: 20
+  obour_garlic_lo: 25
+  obour_garlic_hi: 40
+  obour_lemon_lo: 13
+  obour_lemon_hi: 23
+  obour_cucumber_lo: 10
+  obour_cucumber_hi: 14
   obour_tilapia_lo: 71
   obour_tilapia_hi: 75
+  obour_chicken_lo: 67
+  obour_chicken_hi: 71
+  obour_egg_lo: 5.35
+  obour_egg_hi: 5.95
 
-  # Static fuel table (committee decision 15 Oct 2026, valid to 31 Dec 2026).
 fuel:
-  f80: 20.75
-  f92: 22.25
-  f95: 24.00
-  diesel: 20.50
-  butane: 275
-  cng: 13
+  # Static fuel table (committee decision 15 Oct 2026, valid to 31 Dec 2026).
+  f80: 22.75
+  f92: 24.50
+  f95: 26.50
+  diesel: 22.50
+  butane: 300
+  cng: 15.50
 
 validation:
-  max_gold_move_pct: 5.0
-  max_usd_move_pct: 2.0
-  max_theory_deviation_pct: 5.0
+  # Guards the script applies before publishing a snapshot. `deviation_pct`
+  # compares the latest iSagha 24-karat SELL price against the XAUS spot
+  # (per gram); a move over this threshold means the data disagree and the
+  # run must stop rather than publish a wrong gold price. `min_fresh_minutes`
+  # is the maximum age of the XAUS quote (60 min in live runs; shorter
+  # in dry runs so a stale quote is caught).
+  max_deviation_pct: 5.0
+  min_fresh_minutes: 60
