@@ -53,27 +53,27 @@ manual:
   # NOTE: Masrawy 11:34 + MENAFN agreed on the Sunday snapshot (deltas vs Saturday stated); Cairo24 05:36 report of Saturday's values appears to be the same snapshot with the 12:00am 2026-11-22 date — treat as one snapshot, not two.
   # Dated 2026-11-23 (Monday — official site via Masrawy + ElWatan + Cairo24 majority: potato 20–27, onion 18–26, tomato 7–13, tilapia 76–82; AlHassad/Shorouk/MENAFN show Sunday values — stale, not adopted; Cairo24/MENAFN say tilapia 1 is 70–75 and tilapia 2 is 61–67 vs Masrawy/ElWatan 71–75 and 63–67 — Masrawy/ElWatan adopted as they match the official site).
   # Tilapia kept 71–75: Akhbar Elyoum alone says 73–77 but its vegetable block is Sunday's stale values, so tilapia alone is not adopted (source is unreliable that day).
-  obour_date: "2026-12-10"
-  obour_tomato_lo: 7
-  obour_tomato_hi: 11
+  obour_date: "2026-12-11"
+  obour_tomato_lo: 7.5
+  obour_tomato_hi: 10.5
   obour_potato_lo: 15
   obour_potato_hi: 25
   obour_white_onion_lo: 18
-  obour_white_onion_hi: 22
-  obour_red_onion_lo: 16
-  obour_red_onion_hi: 19
-  obour_zucchini_lo: 8
-  obour_zucchini_hi: 16
-  obour_baladi_cucumber_lo: 10
-  obour_baladi_cucumber_hi: 14
-  obour_romaine_pepper_lo: 9
-  obour_romaine_pepper_hi: 13
-  obour_baladi_orange_lo: 11
+  obour_white_onion_hi: 24
+  obour_red_onion_lo: 17
+  obour_red_onion_hi: 20
+  obour_zucchini_lo: 10
+  obour_zucchini_hi: 20
+  obour_baladi_cucumber_lo: 11
+  obour_baladi_cucumber_hi: 15
+  obour_romaine_pepper_lo: 8
+  obour_romaine_pepper_hi: 14
+  obour_baladi_orange_lo: 10
   obour_baladi_orange_hi: 15
-  obour_baladi_lemon_lo: 13
+  obour_baladi_lemon_lo: 15
   obour_baladi_lemon_hi: 23
   obour_tilapia_lo: 71
-  obour_tilapia_hi: 75
+  obour_tilapia_hi: 74
 
 # Static fuel table (committee decision 15 Oct 2026, valid to 31 Dec 2026).
 fuel:
