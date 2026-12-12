@@ -1,13 +1,12 @@
 {
   "date": "2026-12-12",
-  "stamp_cairo": "السبت 12 ديسمبر 2026 — 02:12 ص",
+  "stamp_cairo": "السبت 12 ديسمبر 2026 — 09:00 ص",
   "run_slot": "morning",
   "next_update": "16:00",
   "values": {
     "gold_usd_oz": 3731.42,
     "gold_egp_gram_24k": 6507.03,
     "silver_usd_oz": 43.85,
-    "btc_usd_xaus": 47233,
     "usd_egp_mid": 54.239745,
     "eur_mid": 58.54,
     "gbp_mid": 70.09,
@@ -22,16 +21,16 @@
     "g18_sell": 5100.0,
     "gp_buy": 47200.0,
     "gp_sell": 47600.0,
-    "s999_buy": 80.75,
+    "s999_buy": 81.0,
     "s999_sell": 84.0,
     "s925_buy": 74.75,
     "s925_sell": 77.75,
     "s800_buy": 64.75,
     "s800_sell": 67.25,
-    "btc_usd": 47144,
-    "btc_egp": 2560332,
-    "eth_usd": 1451.72,
-    "eth_egp": 78841,
+    "btc_usd": 47559,
+    "btc_egp": 2585695,
+    "eth_usd": 1461.23,
+    "eth_egp": 79445,
     "usd_cbe_buy": 54.19,
     "usd_cbe_sell": 54.33,
     "usd_bank_buy": 54.19,
@@ -66,7 +65,9 @@
     "obour_tilapia_lo": 71.0,
     "obour_tilapia_hi": 74.0
   },
-  "notes": [],
+  "notes": [
+    "XAUS failed"
+  ],
   "changes": {
     "g24_sell": -1.1627906976744187,
     "g21_sell": -1.1627906976744187,
@@ -79,7 +80,7 @@
     "egx70": 0.2654315510381441,
     "egx100": 0.08168416947620045
   },
-  "run_hhmm": "02:12 ص",
+  "run_hhmm": "09:00 ص",
   "egx_date": "2026-12-10",
   "obour_date": "2026-12-11"
 }
