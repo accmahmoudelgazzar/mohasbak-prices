@@ -21,20 +21,20 @@ guide:
 
 manual:
   # CBE official USD buy/sell — copy from cbe.org.eg each morning (site blocks bots).
-  # Dated: 2026-12-10 (Thursday close — BankersToday precise 54.1873/54.3257 + banker.news agree 54.19/54.33; Youm7/AlMasryAlYoum 54.05/54.19 are Wednesday's close, stale).
-  usd_cbe_buy: 54.19
-  usd_cbe_sell: 54.33
-  # Bank rates (NBE / Banque Misr) — dated 2026-12-10 (Thursday close — BankersToday: NBE + Banque Misr 54.19/54.29).
-  usd_bank_buy: 54.19
-  usd_bank_sell: 54.29
-  # EGX close — dated 2026-12-10 (Thursday close — ElWatan + Cairo24 + Mubasher + BusinessToday agree 50725.17/17062.74/22789.23, -0.44%/+0.27%/+0.08%, market cap -9.6bn to 4.086tn).
+  # Dated: 2026-12-13 (Sunday 13 Dec close).
+  usd_cbe_buy: 53.95
+  usd_cbe_sell: 54.08
+  # Bank rates (NBE / Banque Misr) — dated 2026-12-13 (Sunday 13 Dec close).
+  usd_bank_buy: 53.95
+  usd_bank_sell: 54.05
+  # EGX close — dated 2026-12-13 (Sunday 13 Dec close).
   # egx_date MUST be updated together with these three values — the page header
   # («إغلاق …») and the change column show this date, and the script never
   # advances it on its own. Format: YYYY-MM-DD.
-  egx_date: "2026-12-10"
-  egx30: 50725.17
-  egx70: 17062.74
-  egx100: 22789.23
+  egx_date: "2026-12-13"
+  egx30: 50116.52
+  egx70: 16779
+  egx100: 22447
   # Food commodities (Cabinet portal via Masrawy) — dated 2026-12-10 (Thursday reading = Wednesday values, unchanged — Masrawy: stable vs yesterday; AlMasryAlYoum shows stale Dec 7 values, not adopted).
   # NOTE: Monday's portal reading moved vs Sunday's config on several items (beans +11%, sunflower +10.6%, corn +15.3%) — portal's own deltas vs its yesterday reading are ~+0% (portal is noisy day-to-day; keep the values it reports each day).
   food_rice: 34.95
@@ -43,7 +43,7 @@ manual:
   food_corn: 126.64
   food_flour: 29.86
   food_beans: 63.28
-  # Obour wholesale prices (EGP/kg) — dated 2026-12-10 (Thursday — Masrawy + ElWatan + Akhbar Elyoum agree; all ranges identical to Wednesday; tilapia kept 71–75 — Akhbar Elyoum alone reports بلطي 1 at 70–73, single source, not adopted).
+  # Obour wholesale prices (EGP/kg) — dated 2026-12-13 (Sunday 13 Dec close).
   # Source: the market's official site, as carried daily by Masrawy
   # (the official site URL itself is still unconfirmed — no auto-scraper
   # until it is resolved; until then these fields are manual like food/CBE).
@@ -53,7 +53,7 @@ manual:
   # NOTE: Masrawy 11:34 + MENAFN agreed on the Sunday snapshot (deltas vs Saturday stated); Cairo24 05:36 report of Saturday's values appears to be the same snapshot with the 12:00am 2026-11-22 date — treat as one snapshot, not two.
   # Dated 2026-11-23 (Monday — official site via Masrawy + ElWatan + Cairo24 majority: potato 20–27, onion 18–26, tomato 7–13, tilapia 76–82; AlHassad/Shorouk/MENAFN show Sunday values — stale, not adopted; Cairo24/MENAFN say tilapia 1 is 70–75 and tilapia 2 is 61–67 vs Masrawy/ElWatan 71–75 and 63–67 — Masrawy/ElWatan adopted as they match the official site).
   # Tilapia kept 71–75: Akhbar Elyoum alone says 73–77 but its vegetable block is Sunday's stale values, so tilapia alone is not adopted (source is unreliable that day).
-  obour_date: "2026-12-11"
+  obour_date: "2026-12-13"
   obour_tomato_lo: 7.5
   obour_tomato_hi: 10.5
   obour_potato_lo: 15
