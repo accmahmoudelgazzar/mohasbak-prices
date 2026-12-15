@@ -647,7 +647,7 @@ def main():
     hh = now_cairo.strftime("%I:%M")
     ap = "ص" if now_cairo.hour < 12 else "م"
     stamp = f"{wd} {now_cairo.day} {mo} {now_cairo.year} — {hh} {ap}"
-    next_update = "16:00" if hour < 12 else "09:00 (غداً)"
+    next_update = "16:00" if hour < 16 else "09:00 (غداً)"
     # Change vs yesterday (for the «التغير عن الأمس» column) + run time
     # (for the per-source «آخر تحديث للسعر» lines, which were hardcoded).
     yest = load_yesterday()
