@@ -81,6 +81,20 @@ MAX_USD_MOVE_PCT = 2.0      # vs previous snapshot
 MAX_OBOUR_MOVE_PCT = 60.0   # vs previous snapshot (wholesale moves fast; raised 40 -> 60 on 2026-11-19 after verified +50% zucchini move 12 -> 18, Obour official site)
 MAX_THEORY_DEVIATION_PCT = 5.0  # iSagha vs XAUS theoretical (raised 3.0 -> 5.0 by owner order 2026-12-02)
 
+# Permanent hero images for the two prices pages. They live in the page
+# templates too; render_html re-asserts them on every snapshot so a template
+# overwrite can never silently drop the hero at 09:00/16:00 again.
+HERO_IMAGES = {
+    "mohasbak": (
+        "https://daleel-images.pages.dev/page-mohasbak-blog-page_12-hero.webp",
+        "أسعار اليوم في مصر — الذهب والدولار والوقود والسلع",
+    ),
+    "guide": (
+        "https://daleel-images.pages.dev/page-daleel-blog-page_181-hero.webp",
+        "أسعار اليوم في القاهرة — الذهب والدولار والوقود والسلع",
+    ),
+}
+
 
 def log(msg):
     print(f"[{datetime.now(CAIRO).strftime('%H:%M:%S')}] {msg}", flush=True)
@@ -371,6 +385,49 @@ def check_move(key, new, prev, max_pct):
         raise ValueError(f"Move check failed: {key} {old} -> {new} ({pct:.2f}% > {max_pct}%)")
 
 
+def ensure_hero_image(html, page_kind):
+    """Return html with exactly one canonical hero image at the page top.
+
+    The hero is inserted immediately after the template <style> block (before
+    the visible heading). An existing hero with the same src is normalized to
+    the canonical tag/alt and duplicates of that same src are removed; no
+    other image or content is touched.
+    """
+    hero = HERO_IMAGES.get(page_kind)
+    if not hero:
+        return html
+    src, alt = hero
+    canonical = (
+        f'<img src="{src}" alt="{alt}" '
+        'style="display:block;width:100%;max-width:100%;height:auto;'
+        'border-radius:12px;margin:0 0 14px 0;" '
+        'loading="eager" fetchpriority="high" />'
+    )
+    pattern = re.compile(
+        r'<img\b[^>]*\bsrc=["\']' + re.escape(src) + r'["\'][^>]*>',
+        re.IGNORECASE,
+    )
+    seen = False
+
+    def replace(match):
+        nonlocal seen
+        if seen:
+            return ""
+        seen = True
+        return canonical
+
+    html = pattern.sub(replace, html)
+    if seen:
+        return html
+    if "</style>" in html:
+        return html.replace("</style>", "</style>\n\n" + canonical + "\n", 1)
+    opening_div = re.search(r"<div\b[^>]*>", html, re.IGNORECASE)
+    if opening_div:
+        end = opening_div.end()
+        return html[:end] + "\n" + canonical + "\n" + html[end:]
+    return canonical + "\n" + html
+
+
 def render_html(snapshot, template_path, page_kind):
     """Replace values inside elements by id in the given page template.
 
@@ -381,6 +438,7 @@ def render_html(snapshot, template_path, page_kind):
     """
     with open(template_path, encoding="utf-8") as f:
         html = f.read()
+    html = ensure_hero_image(html, page_kind)
     vals = snapshot["values"]
 
     def fmt(v):
