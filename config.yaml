@@ -22,27 +22,27 @@ guide:
 manual:
   # CBE official USD buy/sell — copy from cbe.org.eg each morning (site blocks bots).
   # Dated: 2026-12-15 (Tuesday 15 Dec close).
-  usd_cbe_buy: 54.18
-  usd_cbe_sell: 54.32
+  usd_cbe_buy: 54.14
+  usd_cbe_sell: 54.28
   # Bank rates (NBE / Banque Misr) — dated 2026-12-15 (Tuesday 15 Dec close).
-  usd_bank_buy: 54.19
-  usd_bank_sell: 54.29
+  usd_bank_buy: 54.15
+  usd_bank_sell: 54.25
   # EGX close — dated 2026-12-15 (Tuesday 15 Dec close).
   # egx_date MUST be updated together with these three values — the page header
   # («إغلاق …») and the change column show this date, and the script never
   # advances it on its own. Format: YYYY-MM-DD.
-  egx_date: "2026-12-15"
-  egx30: 49651.46
-  egx70: 16294.1
-  egx100: 21843.5
+  egx_date: "2026-12-16"
+  egx30: 49005.85
+  egx70: 16113.53
+  egx100: 21580.37
   # Food commodities (Cabinet portal via Masrawy) — dated 2026-12-10 (Thursday reading = Wednesday values, unchanged — Masrawy: stable vs yesterday; AlMasryAlYoum shows stale Dec 7 values, not adopted).
   # NOTE: Monday's portal reading moved vs Sunday's config on several items (beans +11%, sunflower +10.6%, corn +15.3%) — portal's own deltas vs its yesterday reading are ~+0% (portal is noisy day-to-day; keep the values it reports each day).
-  food_rice: 34.95
-  food_sugar: 36.77
-  food_sunflower: 104.58
-  food_corn: 126.64
-  food_flour: 29.86
-  food_beans: 63.28
+  food_rice: 34.94
+  food_sugar: 35.12
+  food_sunflower: 111.92
+  food_corn: 131.81
+  food_flour: 28.12
+  food_beans: 63.03
   # Obour wholesale prices (EGP/kg) — dated 2026-12-15 (Tuesday 15 Dec close).
   # Source: the market's official site, as carried daily by Masrawy
   # (the official site URL itself is still unconfirmed — no auto-scraper
@@ -53,24 +53,24 @@ manual:
   # NOTE: Masrawy 11:34 + MENAFN agreed on the Sunday snapshot (deltas vs Saturday stated); Cairo24 05:36 report of Saturday's values appears to be the same snapshot with the 12:00am 2026-11-22 date — treat as one snapshot, not two.
   # Dated 2026-11-23 (Monday — official site via Masrawy + ElWatan + Cairo24 majority: potato 20–27, onion 18–26, tomato 7–13, tilapia 76–82; AlHassad/Shorouk/MENAFN show Sunday values — stale, not adopted; Cairo24/MENAFN say tilapia 1 is 70–75 and tilapia 2 is 61–67 vs Masrawy/ElWatan 71–75 and 63–67 — Masrawy/ElWatan adopted as they match the official site).
   # Tilapia kept 71–75: Akhbar Elyoum alone says 73–77 but its vegetable block is Sunday's stale values, so tilapia alone is not adopted (source is unreliable that day).
-  obour_date: "2026-12-15"
-  obour_tomato_lo: 10
+  obour_date: "2026-12-16"
+  obour_tomato_lo: 7
   obour_tomato_hi: 15
-  obour_potato_lo: 10
+  obour_potato_lo: 12
   obour_potato_hi: 19
-  obour_white_onion_lo: 17
-  obour_white_onion_hi: 23
-  obour_red_onion_lo: 17
+  obour_white_onion_lo: 18
+  obour_white_onion_hi: 21
+  obour_red_onion_lo: 18
   obour_red_onion_hi: 20
-  obour_zucchini_lo: 20
-  obour_zucchini_hi: 40
+  obour_zucchini_lo: 15
+  obour_zucchini_hi: 25
   obour_baladi_cucumber_lo: 12
   obour_baladi_cucumber_hi: 16
   obour_romaine_pepper_lo: 10
   obour_romaine_pepper_hi: 14
-  obour_baladi_orange_lo: 10
+  obour_baladi_orange_lo: 11
   obour_baladi_orange_hi: 15
-  obour_baladi_lemon_lo: 10
+  obour_baladi_lemon_lo: 17
   obour_baladi_lemon_hi: 23
   obour_tilapia_lo: 71
   obour_tilapia_hi: 74
